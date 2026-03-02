@@ -16,11 +16,12 @@ Kiro picks up the skill automatically on the next session.
 
 ### visual-explainer
 
-Generates self-contained HTML pages for technical diagrams, data tables, diff reviews, plan audits, slide decks, and project recaps. Adapted from [nicobailon/visual-explainer](https://github.com/nicobailon/visual-explainer) (MIT).
+Generates self-contained HTML pages for technical diagrams, data tables, diff reviews, plan audits, slide decks, and project recaps.
 
 Output goes to `~/.kiro/diagrams/` and opens in your browser.
 
 **Capabilities** — ask the agent naturally:
+
 - "Draw a diagram of our auth flow"
 - "Do a diff review"
 - "Generate a visual plan for this feature"
@@ -34,4 +35,5 @@ Detailed workflow guides live in `visual-explainer/prompts/` — the agent reads
 ## License
 
 MIT
-# kiro-skills
+
+Inspired by [nicobailon/visual-explainer](https://github.com/nicobailon/visual-explainer) (MIT) and [Anthropic's front end design skill](https://github.com/anthropics/skills)
