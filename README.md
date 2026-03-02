@@ -32,8 +32,8 @@ Output goes to `~/.kiro/diagrams/` and opens in your browser.
 
 Detailed workflow guides live in `visual-explainer/prompts/` — the agent reads these as reference material when you trigger a capability.
 
+Adapted from [nicobailon/visual-explainer](https://github.com/nicobailon/visual-explainer) (MIT) and inspired by [Anthropic's frontend-design skill](https://github.com/anthropics/skills).
+
 ## License
 
 MIT
-
-Inspired by [nicobailon/visual-explainer](https://github.com/nicobailon/visual-explainer) (MIT) and [Anthropic's front end design skill](https://github.com/anthropics/skills)
